@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+
+  --color-clinic-dark: #031c14;
+  --color-clinic-cream: #ddefde;
+  --color-clinic-accent: #dbc093;
+  --color-clinic-slate: #779e91;
+}
+
+@layer base {
+  body {
+    @apply bg-clinic-dark text-clinic-cream font-sans antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+}
+
+.glass-card {
+  @apply bg-white/5 backdrop-blur-md border border-white/10;
+}
+
+.btn-primary {
+  @apply px-6 py-3 rounded-full bg-clinic-cream text-clinic-dark font-medium transition-all hover:bg-clinic-accent hover:scale-105 active:scale-95;
+}
+
+.btn-outline {
+  @apply px-6 py-3 rounded-full border border-clinic-cream/30 text-clinic-cream font-medium transition-all hover:border-clinic-cream hover:bg-clinic-cream/10;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-clinic-dark;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-clinic-cream/20 rounded-full hover:bg-clinic-cream/40;
+}
